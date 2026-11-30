@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Encryption Completed</title>
+
+    <style>
+        body {
+            font-family: Segoe UI, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: #0d47a1;
+            padding: 18px;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .box {
+            background: white;
+            width: 70%;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .key-box {
+            background: #e3f2fd;
+            padding: 15px;
+            border-left: 4px solid #0d47a1;
+            font-family: Consolas, monospace;
+            font-size: 15px;
+            word-break: break-all;
+            margin-bottom: 25px;
+        }
+
+        .list-box {
+            background: #fafafa;
+            padding: 15px;
+            border-left: 4px solid #1565c0;
+            border-radius: 6px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 15px;
+            background: #1565c0;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #0d47a1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">✅ Encryption Completed</div>
+
+    <div class="box">
+        <h2>✅ Encryption Successful!</h2>
+
+        <h3>Your ChaCha20 Key (HEX):</h3>
+        <div class="key-box">
+            {{ key_hex }}
+        </div>
+
+        <h3>Encrypted Slice Files:</h3>
+        <div class="list-box">
+            <ul>
+            {% for f in enc_files %}
+                <li>{{ f }}</li>
+            {% endfor %}
+            </ul>
+        </div>
+
+        <a href="/">⬅ Go Back</a>
+    </div>
+
+</body>
+</html>
